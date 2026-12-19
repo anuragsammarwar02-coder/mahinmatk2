@@ -1,0 +1,358 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Trishul St Mt | Official Telegram</title>
+
+<!-- Meta Pixel Code -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;
+s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}
+(window, document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '1802714260785182');
+fbq('track', 'PageView');
+</script>
+<noscript>
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1802714260785182&ev=PageView&noscript=1"/>
+</noscript>
+<!-- End Meta Pixel Code -->
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: white;
+    background: linear-gradient(135deg,#07152d,#142e59,#650d20);
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+/* TOP BAR */
+.top-btn {
+    background: linear-gradient(90deg,#ffd700,#ffb700);
+    color: #111;
+    padding: 16px;
+    font-size: 18px;
+    font-weight: 900;
+    cursor: pointer;
+    position: relative;
+    z-index: 5;
+    box-shadow: 0 4px 18px #0005;
+}
+
+/* MAIN CONTENT */
+.container {
+    position: relative;
+    z-index: 2;
+    max-width: 500px;
+    margin: auto;
+    padding: 20px 15px 35px;
+}
+
+/* LOGO */
+.profile {
+    margin-top: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.logo {
+    width: 145px;
+    height: 145px;
+    border-radius: 50%;
+    border: 6px solid #ffd700;
+    background: linear-gradient(145deg,#142e59,#050505);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 90px;
+    font-weight: 900;
+    color: #ffd700;
+    text-shadow: 0 0 18px #ffd700;
+    box-shadow: 0 0 28px #ffd70080;
+    animation: bounceGlow 2.5s infinite;
+}
+
+@keyframes bounceGlow {
+    0%,100% {
+        transform: translateY(0);
+        box-shadow: 0 0 12px #ffd700;
+    }
+    50% {
+        transform: translateY(-8px);
+        box-shadow: 0 0 35px #ffd700;
+    }
+}
+
+/* TITLE */
+.title {
+    margin-top: 20px;
+    font-size: 30px;
+    font-weight: 900;
+    color: #ffd700;
+    text-shadow: 0 0 12px #ffd70070;
+}
+
+.subtitle {
+    margin-top: 8px;
+    font-size: 17px;
+    font-weight: 800;
+    color: white;
+}
+
+.tag {
+    margin-top: 12px;
+    font-size: 14px;
+    color: #ffe88b;
+    font-weight: bold;
+    line-height: 1.6;
+}
+
+/* STATUS */
+.status {
+    display: inline-block;
+    margin-top: 18px;
+    background: #ffffff15;
+    border: 1px solid #ffd70070;
+    border-radius: 30px;
+    padding: 9px 18px;
+    font-size: 13px;
+    color: #ffd700;
+    font-weight: bold;
+}
+
+/* INFO BOX */
+.box {
+    background: linear-gradient(135deg,#fff8dc,#ffe8a3);
+    color: #171717;
+    margin: 13px 0;
+    padding: 15px;
+    border-radius: 12px;
+    font-weight: 800;
+    font-size: 15px;
+    box-shadow: 0 5px 15px #0003;
+}
+
+/* BUTTONS */
+.join-btn, .contact-btn {
+    display: block;
+    text-decoration: none;
+    padding: 17px 12px;
+    margin: 16px 0;
+    border-radius: 14px;
+    font-size: 17px;
+    font-weight: 900;
+    transition: .3s;
+    position: relative;
+    z-index: 3;
+}
+
+.join-btn {
+    background: linear-gradient(90deg,#ffe000,#ffb700);
+    color: #111;
+    box-shadow: 0 5px 22px #ffd70065;
+    animation: pulse 1.7s infinite;
+}
+
+.contact-btn {
+    background: linear-gradient(90deg,#168ce5,#0875c9);
+    color: white;
+    border: 1px solid #75c7ff;
+    box-shadow: 0 5px 20px #0875c950;
+}
+
+.join-btn:active, .contact-btn:active {
+    transform: scale(.96);
+}
+
+@keyframes pulse {
+    0%,100% { transform: scale(1); }
+    50% { transform: scale(1.035); }
+}
+
+/* FOOTER */
+.footer {
+    margin-top: 25px;
+    font-size: 12px;
+    color: #ffffffa0;
+    line-height: 1.8;
+}
+
+/* CANDLE BACKGROUND */
+canvas {
+    position: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    height: 45%;
+    z-index: 1;
+    opacity: .28;
+    pointer-events: none;
+}
+
+@media(max-width:400px) {
+    .title {font-size:26px;}
+    .logo {width:125px;height:125px;font-size:78px;}
+    .join-btn,.contact-btn {font-size:15px;}
+}
+</style>
+</head>
+
+<body>
+
+<canvas id="chart"></canvas>
+
+<!-- TOP BUTTON -->
+<a href="https://t.me/+lVZaoOLw8NUyOTI1"
+   style="text-decoration:none;color:inherit;">
+    <div class="top-btn">
+        ✦ JOIN TRISHUL ST MT TELEGRAM ✦
+    </div>
+</a>
+
+<div class="container">
+
+    <!-- LOGO -->
+    <div class="profile">
+        <div class="logo">T</div>
+    </div>
+
+    <!-- NAME -->
+    <div class="title">
+        TRISHUL ST MT
+    </div>
+
+    <div class="subtitle">
+        OFFICIAL TELEGRAM CHANNEL
+    </div>
+
+    <div class="tag">
+        ✦ MARKET UPDATES ✦<br>
+        Trading Insights & Market Information
+    </div>
+
+    <div class="status">
+        ● OFFICIAL TELEGRAM COMMUNITY
+    </div>
+
+    <!-- INFO BOXES -->
+    <div class="box">
+        ✦ TRISHUL ST MT ✦
+    </div>
+
+    <div class="box">
+        📊 MARKET UPDATES & INFORMATION
+    </div>
+
+    <div class="box">
+        ⚡ STAY CONNECTED WITH OUR COMMUNITY
+    </div>
+
+    <!-- MAIN CTA -->
+    <a class="join-btn"
+       href="https://t.me/+lVZaoOLw8NUyOTI1"
+       target="_blank"
+       rel="noopener noreferrer">
+        🚀 JOIN TELEGRAM CHANNEL
+    </a>
+
+    <div class="footer">
+        Welcome To TRISHUL ST MT<br>
+        Stay Connected • Stay Updated<br><br>
+        © 2026 TRISHUL ST MT
+        <br><br>
+        Trading involves risk. No guaranteed returns.
+    </div>
+
+</div>
+
+<!-- CANDLE ANIMATION -->
+<script>
+const canvas = document.getElementById("chart");
+const ctx = canvas.getContext("2d");
+
+function resize() {
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight * 0.45;
+}
+resize();
+window.addEventListener("resize", resize);
+
+let candles = [];
+const candleW = 8;
+const gap = 6;
+const speed = 1.1;
+
+function makeCandle() {
+    let o = Math.random()*20+40;
+    let c = o+(Math.random()-0.5)*20;
+
+    return {
+        o,c,
+        h:Math.max(o,c)+8,
+        l:Math.min(o,c)-8,
+        x:-20
+    };
+}
+
+for(let i=0;i<60;i++) {
+    let c=makeCandle();
+    c.x=i*(candleW+gap);
+    candles.push(c);
+}
+
+function draw() {
+    ctx.clearRect(0,0,canvas.width,canvas.height);
+
+    candles.forEach(c=>{
+        c.x+=speed;
+
+        let base=canvas.height*.75;
+        let scale=2;
+
+        let oy=base-c.o*scale;
+        let cy=base-c.c*scale;
+        let hy=base-c.h*scale;
+        let ly=base-c.l*scale;
+
+        ctx.strokeStyle="#ffffff";
+        ctx.beginPath();
+        ctx.moveTo(c.x+candleW/2,hy);
+        ctx.lineTo(c.x+candleW/2,ly);
+        ctx.stroke();
+
+        ctx.fillStyle=c.c>c.o?"#00e676":"#ff5252";
+
+        ctx.fillRect(
+            c.x,
+            Math.min(oy,cy),
+            candleW,
+            Math.max(2,Math.abs(oy-cy))
+        );
+
+        if(c.x>canvas.width) {
+            Object.assign(c,makeCandle());
+        }
+    });
+
+    requestAnimationFrame(draw);
+}
+
+draw();
+</script>
+
+</body>
+</html>
